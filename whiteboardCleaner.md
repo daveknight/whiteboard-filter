@@ -11,13 +11,15 @@ The script is here:
 
 Here are some of the input images:
 
-- [Example input 1](http://i.imgur.com/CTSIPwm.jpg)
-- [Example input 2](http://i.imgur.com/37GXrwo.jpg)
+[[ http://i.imgur.com/CTSIPwm.jpg | height = 300px]]
+
+[[http://i.imgur.com/37GXrwo.jpg | height = 300px]]
 
 And here are the results:
 
-- [Output example 1](http://i.imgur.com/Qf3jkBW.png)
-- [Output example 2](http://i.imgur.com/oNueb0L.png)
+[[http://i.imgur.com/Qf3jkBW.png | height = 300px]]
+
+[[http://i.imgur.com/oNueb0L.png | height = 300px]]
 
 # Usage
 
