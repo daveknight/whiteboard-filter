@@ -11,15 +11,15 @@ The script is here:
 
 Here are some of the input images:
 
-![](http://i.imgur.com/CTSIPwmm.jpg)
+![](http://i.imgur.com/27aDJ6b.jpg)
 
-![](http://i.imgur.com/37GXrwom.jpg)
+![](http://i.imgur.com/LaRWFT4.jpg)
 
 And here are the results:
 
-![](http://i.imgur.com/Qf3jkBWm.png)
+![](http://i.imgur.com/xMxM8P2.png)
 
-![](http://i.imgur.com/oNueb0Lm.png)
+![](http://i.imgur.com/E3XoM3e.png)
 
 # Usage
 
