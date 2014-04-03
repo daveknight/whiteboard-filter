@@ -5,7 +5,7 @@ This simple script will take a picture of a whiteboard and use parts of the Imag
 The script is here: 
 
 	#!/bin/bash
-	convert $1 -resize %50 -morphology Convolve DoG:15,100,0 -negate -normalize -blur 0x1 -channel RBG -level 60%,91%,0.1 $2
+	convert $1 -morphology Convolve DoG:15,100,0 -negate -normalize -blur 0x1 -channel RBG -level 60%,91%,0.1 $2
 
 # Results
 
